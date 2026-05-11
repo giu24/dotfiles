@@ -1,0 +1,15 @@
+[Security]
+EAP-Method=PEAP
+EAP-Identity=anonymous@unitn.it
+EAP-method-ServerDomainMask=unitn.it
+EAP-PEAP-Phase2-Method=MSCHAPV2
+EAP-method-CACert=/path/to/ca.pem
+EAP-PEAP-Phase2-Identity=nome.cognome@unitn.it
+EAP-PEAP-Phase2-Password-Hash=(hash password)
+
+[Settings]
+AutoConnect=true
+
+# per generare l'hash della password
+# echo -n "password" | iconv -t utf16le | openssl md4 -provider legacy
+# questo file va messo in /var/lib/iwd
